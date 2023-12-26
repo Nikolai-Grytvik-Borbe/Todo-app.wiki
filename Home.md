@@ -1,1 +1,1 @@
-Welcome to the Todo-app wiki!
+The project is still in its early stages
